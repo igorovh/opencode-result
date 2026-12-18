@@ -53,6 +53,6 @@
     "@types/bun": "1.4.5",
     "opencode-tui-recorder": "github:igorovh/opencode-tui-recorder#v0.1.0",
     "solid-js": "1.9.21",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
